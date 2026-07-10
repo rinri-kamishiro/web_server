@@ -1,0 +1,16 @@
+html{
+    background-color: #D5DCDA;
+}
+body {
+    margin: 0;
+    display: flex;
+    justify-content: center;
+
+}
+.contents{
+    width: 100%;
+    max-width: 900px;
+}
+h1{
+    text-align: center;
+}

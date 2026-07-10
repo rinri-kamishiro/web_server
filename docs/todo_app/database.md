@@ -1,0 +1,9 @@
+| カラム      |   型    | NULL  |     説明 |
+| :---------- | :-----: | :---: | -------: |
+| id          | bigint  |   x   |       PK |
+| title       | string  |   x   | タイトル |
+| description |  text   |  〇   |     内容 |
+| status      | integer |   x   |     状態 |
+| priority    | integer |   x   |   優先度 |
+| dadline     |  date   |  〇   |     期限 |
+| project_id  | bigint  |   x   |       FK |
